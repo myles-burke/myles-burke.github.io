@@ -17,7 +17,10 @@ h1 {
     font-weight: 700;
 }
 
-h2, h3, h4, h5 {
+h2,
+h3,
+h4,
+h5 {
     font-weight: 600;
 }
 
@@ -33,25 +36,9 @@ p {
 }
 
 .headshot {
-    width: 250px;
-    height: 250px;
+    width: 25%;
     object-fit: cover;
     border-radius: 50%;
-}
-
-.email {
-    cursor: pointer;
-    border: none;
-    width: 20px;
-    height: 20px;
-    background: none;
-    padding: 0;
-    vertical-align: middle;
-}
-
-.emailLink {
-    text-decoration: none;
-    display: inline-block;
 }
 
 #projectCarousel {
@@ -151,13 +138,13 @@ p {
     margin-bottom: 20px;
 }
 
-.footer-links a {
+a {
     color: white;
     text-decoration: none;
     transition: color 0.2s ease;
 }
 
-.footer-links a:hover {
+a:hover {
     color: #adb5bd;
     text-decoration: underline;
 }
