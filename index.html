@@ -1,176 +1,113 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <title>About Myles Burke</title>
-    <style>
-      body {
-        font-family: Arial, sans-serif;
-        max-width: 800px;
-        margin: 0 auto;
-        padding: 20px;
-        background-color: #a1abb7;
 
-      }
+<head>
+  <title>About Myles Burke</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="index.css">
+</head>
 
-      header, section, footer {
-        margin-bottom: 40px;
-      }
+<body>
+  <header>
+    <h1>Myles Burke</h1>
+    <img src="images/boat.jpg" alt="Headshot" class="headshot">
+    <p style="margin: 2px 0;"><em>James Madison University</em></p>
+    <p style="margin: 2px 0;"><em>Bachelor of Science Computer Science</em></p>
+    <p style="margin: 2px 0;"><em>Minor in Statistics and Chinese</em></p>
 
-
-      header {
-        text-align: center;
-      }
-
-      .project-card {
-        background-color: #f0f0f0;
-        padding: 15px;
-        border-radius: 8px;
-        margin-bottom: 20px;
-      }
-
-      .project-card h3 {
-        margin-top: 0;
-      }
-
-      .headshot {
-        width: 250px;
-        height: 250px;
-        object-fit: cover;
-        border-radius: 50%;
-      }
-
-    .email {
-      cursor: pointer;
-      border: none;
-      width: 20px;
-      height: 20px;
-      background: none;
-      padding: 0;
-      vertical-align: middle;
-    }
-
-    .emailLink {
-      text-decoration: none;
-      display: inline-block;
-    }
-
-    </style>
-  </head>
-  <body>
-    <header>
-      <h1>Myles Burke</h1>
-      <p><b>Contact</b>: burkemyles63@gmail.com
-        <a href="mailto:burkemyles63@gmail.com" class="emailLink">
-            <img src="images/email.png" alt="email" class="email">
-        </a>
-      | <a href="https://github.com/myles-burke" target="blank" rel="noopener noreferrer">GitHub</a> |
-      <a href="Resume.pdf" target="_blank">Resume</a></p>
-
-
-      <img src="images/boat.jpg" alt="Headshot" class="headshot">
-      <p style="margin: 2px 0;"><em>James Madison University</em></p>
-      <p style="margin: 2px 0;"><em>Bachelor of Science Computer Science</em></p>
-      <p style="margin: 2px 0;"><em>Minor in Statistics and Chinese</em></p>
-
-
+    <div class="bio">
       <h2>Biography</h2>
       <p>Interested in Automation, Software Engineering, and Creating Unique Projects.</p>
-    </header>
+    </div>
+  </header>
 
-    <section class="projects">
-      <div class="project-card" style="position: relative; overflow: hidden; aspect-ratio: 16 / 9; color: white;">
-        <video autoplay loop muted playsinline
-               style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0;">
+  <div id="projectCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+    <!-- indicators -->
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#projectCarousel" data-bs-slide-to="0" class="active" aria-current="true"
+        aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#projectCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#projectCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner">
+      <!-- Vid 1 -->
+      <div class="carousel-item active">
+        <video autoplay loop muted playsinline>
           <source src="projectVideos/foodsearch.mp4" type="video/mp4">
         </video>
-
-        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;
-              background-color: rgba(0, 0, 0, 0.4); z-index: 1;"></div>
-
-        <div style="position: relative; z-index: 2; padding: 20px;">
-          <h3>Food Search</h3>
+        <div class="carousel-caption d-none d-md-block vidCaption">
+          <h5>Cuisine Search</h5>
         </div>
       </div>
-        <p><strong>Description:</strong></p>
-          <p>Allows users to select a cuisine or randomly generate a food type.
-          The application then returns a list of nearby restaurants matching the selected
-          food. Users can double-click any result to open it directly in Google Maps.</p>
-        <p><strong>How it works:</strong></p>
-          <p>A Java Swing GUI displays a dropdown menu, search bar, and results box.
-          User interactions (dropdown selection or search bar) trigger background tasks
-          using SwingWorker, which automates Chrome via Selenium WebDriver to search Google
-          Maps and scrape restaurant data. Results are then displayed in the GUI, with
-          double-click functionality opening the restaurant location in the default web
-          browser. </p>
-        <p><strong>Technologies / Tools:</strong></p>
-          <p>Java, (Swing GUI, multithreading) Selenium WebDriver,
-          (ChromeDriver and ChromeOptions) WebDriverManager,
-          Google Maps</p>
-      <!-- p2 -->
-      <div class="project-card" style="position: relative; overflow: hidden; aspect-ratio: 16 / 9; color: white;">
-        <video autoplay loop muted playsinline
-               style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0;">
+      <!-- Vid 2 -->
+      <div class="carousel-item">
+        <video autoplay loop muted playsinline>
           <source src="projectVideos/tradingBot.mp4" type="video/mp4">
         </video>
-
-        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;
-              background-color: rgba(0, 0, 0, 0.4); z-index: 1;"></div>
-
-        <div style="position: relative; z-index: 2; padding: 20px;">
-          <h3>Trading Bot</h3>
+        <div class="carousel-caption d-none d-md-block vidCaption">
+          <h5>Trading Bot</h5>
         </div>
       </div>
-        <p><strong>Description:</strong></p>
-          <p>Developed an automated trading bot in Python that integrates the Alpaca
-          Markets API, Market Stack API, and Telegram API. The bot executes real-time
-          trades, backtests custom trading strategies, retrieves historical market data,
-          and sends live alerts. It also includes built-in risk management to control
-          position sizing and risk.</p>
-        <p><strong>How it works:</strong></p>
-          <p>The bot retrieves real-time and historical market data through API calls.
-          It analyzes price action using multiple technical indicators to generate trade
-          signals. When conditions are met, it simulates or places real trades through
-          the Alpaca Markets API while accounting for account size, buying power, and
-          predefined risk parameters. All trades and backtest results are logged for
-          performance analysis, and real-time trade alerts are sent via Telegram.</p>
-        <p><strong>Technologies / Tools:</strong></p>
-          <p>Python, Alpaca Markets API, Market Stack API, Telegram Bot API</p>
-
-          <!--P#  -->
-        <div class="project-card" style="position: relative; overflow: hidden; aspect-ratio: 16 / 9; color: white;">
-          <video autoplay loop muted playsinline
-                 style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0;">
-            <source src="projectVideos/coverGenerator.mp4" type="video/mp4">
+      <!-- Vid 3 -->
+      <div class="carousel-item">
+        <video autoplay loop muted playsinline>
+          <source src="projectVideos/coverGenerator.mp4" type="video/mp4">
         </video>
-
-        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;
-              background-color: rgba(0, 0, 0, 0.4); z-index: 1;"></div>
-
-        <div style="position: relative; z-index: 2; padding: 20px;">
-          <h3>Cover Letter Generator</h3>
+        <div class="carousel-caption d-none d-md-block vidCaption">
+          <h5>Cover Letter Generator</h5>
         </div>
       </div>
-        <p><strong>Description:</strong></p>
-          <p>A web application that generates a professional,
-            customized cover letter from a user's resume and
-            a job description. The generated cover letter is
-            displayed quickly and can be easily copied to
-            the user's clipboard.</p>
 
-        <p><strong>How it works:</strong></p>
-          <p> The application uses Flask as a backend web
-            framework to handle user uploads (resume and
-            job description). The uploaded documents are
-            sent in a tailored API request to OpenRouter,
-            which generates a customized cover letter. The
-            resulting cover letter is displayed at the bottom
-            of the web page for review and easy copying.</p>
+      <!-- Previous button -->
+      <button class="carousel-control-prev custom-carousel-btn" type="button" data-bs-target="#projectCarousel"
+        data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
 
-        <p><strong>Technologies / Tools:</strong></p>
-          <p>Python, HTML, JavaScript, Flask, OpenRouter API</p>
-      </div>
-    </section>
-    <footer>
-    </footer>
-  </body>
+      <!-- Next button -->
+      <button class="carousel-control-next custom-carousel-btn" type="button" data-bs-target="#projectCarousel"
+        data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </div>
+  <footer class="site-footer">
+    <h5>Let's Connect</h5>
+
+    <div class="footer-links">
+      burkemyles63@gmail.com
+      <a href="mailto:burkemyles63@gmail.com" class="emailLink">
+        <i class="bi bi-envelope-fill"></i>
+      </a>
+
+      <span>|</span>
+
+      <a href="https://www.linkedin.com/in/burkeMyles/" target="_blank" rel="noopener noreferrer">
+        LinkedIn
+      </a>
+
+      <span>|</span>
+
+      <a href="https://github.com/myles-burke" target="_blank" rel="noopener noreferrer">
+        GitHub
+      </a>
+
+      <span>|</span>
+
+      <a href="Resume.pdf" target="_blank">Resume</a>
+
+    </div>
+
+    <p class="copyright">
+      &copy; 2026 Myles Burke. All rights reserved.
+    </p>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="index.js"></script>
+</body>
+
 </html>
